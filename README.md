@@ -1,5 +1,8 @@
 # Opencoode
 
+> [!IMPORTANT]
+> This project is archived. Use the [official OpenCode app](https://opencode.ai/mobile) instead. The official app is really good now. You do not need this separate client.
+
 Opencoode is an Android and iOS client for [OpenCode 2](https://github.com/anomalyco/opencode) and active [Pi](https://github.com/earendil-works/pi) sessions. Your computer runs the models and tools. The phone connects to that computer, so you can start, follow, and steer agent sessions away from your desk.
 
 The app uses the OpenCode OC-2 theme, Inter, IBM Plex Mono, and the official icon set.
